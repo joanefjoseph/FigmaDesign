@@ -3,7 +3,6 @@ import type { Page } from "../navigation";
 const display = { fontFamily: "var(--font-display)" } as const;
 
 const points = [
-  ["The story", "A 60-second look at why fans drop off when they're redirected to a third-party checkout."],
   ["The demo", "Tap through a fan's purchase on an artist's own site: verify, pick seats, check out, get your ticket."],
   ["No setup", "Fictional artist and venue. No real tickets and no real payment."],
 ];
@@ -21,7 +20,7 @@ export default function LiveDemo({ onNavigate }: { onNavigate: (page: Page) => v
             Buy a ticket <span className="gradient-text">without leaving</span> the site
           </h1>
           <p className="text-[#888] text-lg leading-relaxed mb-8 max-w-lg">
-            This is what your fans would experience. Play the story, then tap through a purchase
+            This is what your fans would experience. Tap through a purchase
             built on Show Stop.
           </p>
           <div className="space-y-5 mb-10">
