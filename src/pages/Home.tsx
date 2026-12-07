@@ -152,7 +152,7 @@ export default function Home({ onNavigate }: { onNavigate: (page: Page) => void 
               Be the fan. <span className="gradient-text">Buy the ticket.</span>
             </h2>
             <p className="text-[#888] text-base leading-relaxed mb-8">
-              Watch a 60-second story, then tap through a real checkout flow powered by Show Stop. No sign-up needed.
+              Tap through a real checkout flow powered by Show Stop. No sign-up needed.
             </p>
             <button
               onClick={() => onNavigate("live-demo")}
@@ -163,10 +163,16 @@ export default function Home({ onNavigate }: { onNavigate: (page: Page) => void 
             </button>
           </div>
           <div className="hidden md:flex justify-center">
-            <div className="w-48 aspect-[9/16] rounded-[1.5rem] border border-[#2a2a2a] bg-black flex flex-col items-center justify-center gap-3" style={{ boxShadow: "0 0 60px #d9529e22" }}>
+            <button
+              type="button"
+              onClick={() => onNavigate("live-demo")}
+              aria-label="Try the live demo"
+              className="w-48 aspect-[9/16] rounded-[1.5rem] border border-[#2a2a2a] bg-black flex flex-col items-center justify-center gap-3 cursor-pointer hover:border-[#d9529e]/60 hover:scale-[1.03] transition-all"
+              style={{ boxShadow: "0 0 60px #d9529e22" }}
+            >
               <span className="text-4xl">🎟</span>
-              <span className="text-white font-bold uppercase text-sm" style={{ fontFamily: "var(--font-display)" }}>Play the story</span>
-            </div>
+              <span className="text-white font-bold uppercase text-sm" style={{ fontFamily: "var(--font-display)" }}>Try the demo</span>
+            </button>
           </div>
         </div>
       </section>
